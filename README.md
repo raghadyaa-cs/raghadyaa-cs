@@ -2,7 +2,7 @@
 
 ###
 
-<h4 align="left">I'm a passionate Palestinian programmer based in Amman, Jordan!! Currently a 2nd year Computer Science student at Al Zaytooneh Univesity!! I speak English , Italian ,and Arabic (as a native language )!!🤍</h4>
+<h4 align="left">I'm a passionate programmer based in Amman, Jordan!! Currently a 2nd year Computer Science student at Al Zaytooneh Univesity!! I speak English , Italian ,and Arabic (as a native language )!!🤍</h4>
 
 ###
 
